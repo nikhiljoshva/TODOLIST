@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "A modern dark-themed To-Do List and task management web application with full CRUD operations, priority tracking, search, filtering, and persistent Local Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
